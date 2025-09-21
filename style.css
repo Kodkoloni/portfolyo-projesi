@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rebeccapurple;
+    padding: 7%;
+}
+
+.baslik-kapsayici{
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.baslik-kapsayici h2{
+    font-size: 55px;
+}
+
+.logo{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.baslik-kapsayici h2 span{
+    animation: animasyon 2s linear infinite;
+}
+
+@keyframes animasyon{
+    0%{
+        color: white;
+    }
+    100%{
+        color: rebeccapurple;
+    }
+}
+
+.kapsayici{
+    background-color: white;
+    padding: 7% 5%;
+    border-radius: 40px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.sayi{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.kapsayici h3{
+    font-family: "Roboto Slab", serif;
+    font-size: 30px;
+}
+
+.kapsayici .bilgi{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.kapsayici .bilgi img{
+    width: 25%;
+    border-radius: 10px;
+    transition: 0.2s all;
+}
+
+.kapsayici .bilgi img:hover{
+    transform: scale(1.1);
+}
+
+.kapsayici .bilgi p{
+    width: 75%;
+    font-family: "Roboto Slab", serif;
+}
+
+.yetenekler .sag{
+    margin-top: 40px;
+}
+
+.fotograflar {
+    display: flex;
+    /* justify-content: center; */
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.fotograflar .foto {
+    width: 23%;
+    height: 200px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.fotograflar .foto img {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+    transition: 0.2s all;
+}
+
+.foto .overlay{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    border-radius: 20px;
+    position: absolute;
+    top: -100%;
+    transition: 0.2s all;
+    opacity: 0.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    -webkit-text-stroke: 2px black;
+    color: white;
+}
+
+.fotograflar .foto:hover .overlay{
+    top: 0;
+}
+
+.fotograflar .foto img:hover{
+    transform: scale(1.1);
+}
+
+.deneyim{
+    margin-top: 40px;
+}
+
+.maliyet-kapsayici{
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+}
+
+.maliyet select{
+    width: 100%;
+    height: 40px;
+}
+
+.maliyet button{
+    width: 100px;
+    height: 40px;
+    margin-top: 22px;
+    background-color: rebeccapurple;
+    color: white;
+    border-radius: 10px;
+    border: none;
+}
+
+.iletisim-baslik{
+    margin-top: 40px;
+}
+
+.iletisim{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.iletisim .sol{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.iletisim .sol input,
+.iletisim .sol textarea{
+    margin-bottom: 20px;
+    padding-inline: 2%;
+    outline: 0;
+    color: blue;
+}
+
+.iletisim .sol input:focus,
+.iletisim .sol textarea:focus{
+    outline: 1px solid rebeccapurple;
+}
+
+.iletisim .sol input::placeholder,
+.iletisim .sol textarea::placeholder{
+    color: rebeccapurple;
+}
+
+.iletisim .sol input{
+    height: 40px;
+}
+
+.iletisim .sag{
+    width: 45%;
+}
+
+.iletisim .sag iframe{
+    width: 100%;
+    height: 425px;
+}
+
+.iletisim .sol button{
+    background-color: purple;
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+}
+
+@media screen and (max-width: 800px) {
+    .fotograflar .foto {
+        width: 45%; 
+    }
+
+    .iletisim .sol,
+    .iletisim .sag{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .fotograflar .foto {
+        width: 100%;
+    }
+
+    .kapsayici .bilgi img{
+        width: 100%;
+    }
+
+    .kapsayici .bilgi p{
+        width: 100%;
+    }
+}
+
